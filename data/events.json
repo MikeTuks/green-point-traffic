@@ -1660,7 +1660,8 @@
   "closures": [],
   "sources": [
    "csv",
-   "dhl_stadium"
+   "dhl_stadium",
+   "sportsdb"
   ],
   "source_ids": {
    "csv": "2027-01-16-stormers-vs-racing-92",
