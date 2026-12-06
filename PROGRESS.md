@@ -1,6 +1,6 @@
 # Progress
 
-*Last updated: 18 Oct 2026. Update this file at the end of each session.*
+*Last updated: 6 Dec 2026. Update this file at the end of each session.*
 
 Design and phases are in [PLAN.md](PLAN.md) (v5). This file tracks where
 things actually stand.
@@ -49,7 +49,10 @@ things actually stand.
   the log; also stored as the GitHub secret `AGE_IDENTITY` (18 Oct) so
   `learn.py` runs in `daily.yml`.
 - **Pages:** source GitHub Actions; deployed by the `pages` job in
-  `daily.yml` from `_site/` (built by `scripts/build_site.py`).
+  `daily.yml` from `_site/` (built by `scripts/build_site.py`). The page's
+  "Refresh data" button (6 Dec) links to the `daily.yml` Run workflow page;
+  a manual run takes ~1 min. Pages sends `max-age=600`, so use Ctrl+Shift+R
+  if the page looks old.
 - **Local tooling quirks (Windows):** `gh` lives at
   `C:\Program Files\GitHub CLI\gh.exe` and may not be on PATH in older
   terminals. The repo uses a repo-local credential helper
@@ -110,6 +113,12 @@ in `data/events_manual.csv` (Cycle Tour closures in `closures_manual.csv`).
   games in the next 42 days are asked about.
 - The Sharks home game on 10 Oct was missed (logger not yet live).
 - November has no home club rugby (international window).
+- **Health check 6 Dec:** 972/975 logger runs ok since 26 Nov; daily job
+  ok every day but runs late (anything from ~00:50 to ~15:40 SAST). The 3
+  failures were a GitHub cron run and a cron-job.org run pushing at once,
+  causing a rebase conflict in the `.age` file (one reading lost each).
+  Fixed with `.gitattributes` `merge=union` on `data/traffic/*.jsonl.age`
+  (lines are independent); not yet seen in a real clash.
 
 ## Open to-dos
 - [x] Back up `age-key.txt` off the laptop (done 12 Oct).
