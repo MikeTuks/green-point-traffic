@@ -75,6 +75,19 @@ h2 {
 .status.bad::before { background: var(--red); }
 .status.loading::before { background: var(--mist); }
 
+.refresh {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--mist);
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--soft);
+  text-decoration: none;
+}
+
+.refresh:hover { border-color: var(--soft); }
+
 #next { padding: 36px 0 12px; }
 
 .when {
