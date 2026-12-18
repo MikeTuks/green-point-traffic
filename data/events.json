@@ -1599,6 +1599,28 @@
   "override": true
  },
  {
+  "id": "2026-12-20-stellenbosch-fc-vs-mamelodi-sundowns",
+  "name": "Stellenbosch FC vs Mamelodi Sundowns",
+  "start": "2026-12-20T15:30:00+02:00",
+  "end_estimate": "2026-12-20T17:30:00+02:00",
+  "end_date": null,
+  "time_confirmed": true,
+  "time_source": "json",
+  "category": "sport",
+  "size": "medium",
+  "crowd_hint": null,
+  "closures": [],
+  "sources": [
+   "dhl_stadium"
+  ],
+  "source_ids": {
+   "dhl_stadium": "event-483"
+  },
+  "status": "confirmed",
+  "rescheduled_from": null,
+  "override": false
+ },
+ {
   "id": "2027-01-02-cape-town-street-parade",
   "name": "Cape Town Street Parade",
   "start": "2027-01-02T06:00:00+02:00",
