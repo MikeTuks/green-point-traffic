@@ -1734,11 +1734,13 @@
   "closures": [],
   "sources": [
    "csv",
-   "dhl_stadium"
+   "dhl_stadium",
+   "sportsdb"
   ],
   "source_ids": {
    "csv": "2027-01-30-stormers-vs-zebre-parma",
-   "dhl_stadium": "event-482"
+   "dhl_stadium": "event-482",
+   "sportsdb": "2550176"
   },
   "status": "confirmed",
   "rescheduled_from": null,
