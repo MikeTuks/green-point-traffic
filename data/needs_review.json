@@ -212,5 +212,11 @@
   "event_id": "2027-01-23-stormers-vs-cardiff-rugby",
   "detail": "CSV 17:00, dhl_stadium 16:00",
   "added": "2026-10-16"
+ },
+ {
+  "type": "rescheduled",
+  "event_id": "2027-02-02-cape-town-street-parade",
+  "detail": "2027-02-02 -> 2027-01-02",
+  "added": "2026-12-30"
  }
 ]

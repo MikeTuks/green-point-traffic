@@ -1642,6 +1642,28 @@
   "override": true
  },
  {
+  "id": "2027-02-02-cape-town-street-parade",
+  "name": "Cape Town Street Parade",
+  "start": "2027-01-02T16:00:00+02:00",
+  "end_estimate": "2027-01-02T19:00:00+02:00",
+  "end_date": null,
+  "time_confirmed": false,
+  "time_source": "default",
+  "category": "other",
+  "size": "big",
+  "crowd_hint": null,
+  "closures": [],
+  "sources": [
+   "dhl_stadium"
+  ],
+  "source_ids": {
+   "dhl_stadium": "event-484"
+  },
+  "status": "confirmed",
+  "rescheduled_from": "2027-02-02",
+  "override": false
+ },
+ {
   "id": "2027-01-03-stormers-vs-bulls",
   "name": "Stormers vs Bulls",
   "start": "2027-01-03T16:00:00+02:00",
@@ -1744,28 +1766,6 @@
   "status": "confirmed",
   "rescheduled_from": null,
   "override": true
- },
- {
-  "id": "2027-02-02-cape-town-street-parade",
-  "name": "Cape Town Street Parade",
-  "start": "2027-02-02T12:00:00+02:00",
-  "end_estimate": "2027-02-02T15:00:00+02:00",
-  "end_date": null,
-  "time_confirmed": true,
-  "time_source": "json",
-  "category": "other",
-  "size": "big",
-  "crowd_hint": null,
-  "closures": [],
-  "sources": [
-   "dhl_stadium"
-  ],
-  "source_ids": {
-   "dhl_stadium": "event-484"
-  },
-  "status": "confirmed",
-  "rescheduled_from": null,
-  "override": false
  },
  {
   "id": "2027-02-27-cape-town-pride-mardi-gras",
